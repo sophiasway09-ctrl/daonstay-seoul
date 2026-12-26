@@ -68,7 +68,7 @@ grep -rn 'sophiasway09-ctrl.github.io' . | grep -v README.md   # 아무것도 �
 
 ## 3. 사진 교체·추가
 
-### 지금 들어 있는 사진 (모두 다온스테이 01 실제 사진)
+### 지금 들어 있는 사진 — 다온스테이 01 (실제 사진 10장)
 ChatGPT 라이브러리의 2026-11-27 초안(`daon-stay-preview.html`)에 base64로 박혀 있던 실제 숙소 사진 10장을 추출했고, 그중 침실 3장은 라이브러리의 `Daon_Stay_Warm_3_Photos.zip`(960×720)으로 고해상도·웜 톤 버전으로 교체했습니다.
 
 | 파일 | 내용 | 크기 |
@@ -84,15 +84,24 @@ ChatGPT 라이브러리의 2026-11-27 초안(`daon-stay-preview.html`)에 base64
 | `daon-stay-01-bathroom-2-lavender-tiles.jpg` | 욕실 2 (라벤더 타일) | 677×508 |
 | `daon-stay-01-bathroom-3-cream-tiles.jpg` | 욕실 3 (크림 타일) | 677×508 |
 
-### 다온스테이 02 사진은 아직 없습니다
-초안·라이브러리에 02(구 Casa Gemma) 사진이 없어서 **가짜 사진을 넣지 않고** 의도적인 플레이스홀더(점선 박스 + "Photos coming soon")로 두었습니다. 02 사진이 생기면:
+### 다온스테이 02 사진 (2026-12-26 추가 완료)
+02(구 Casa Gemma) 사진은 공개 Airbnb 리스팅(`https://www.airbnb.com/h/daondaon`)의 사진 투어에서 받은 실제 사진 중 11장을 골라 넣었습니다. 세로 사진 4장은 4:3 갤러리 비율에 맞춰 크롭했고, 모두 1200px 폭 JPEG(62~273KB)로 재압축했습니다. 텍스트가 박힌 커버 이미지·개인 사진·화재용품 등은 제외했습니다.
 
-1. `assets/images/` 에 `daon-stay-02-<내용>.jpg` 로 저장 (권장: 가로 1200~1600px, 4:3 비율, 150~300KB).
-2. `stay-02/index.html` 에서 두 곳을 교체합니다.
-   - 히어로: `<div class="photo-placeholder" ...> ... </div>` → `<figure class="hero-photo"><img src="/assets/images/..." width="960" height="720" alt="설명" fetchpriority="high"><figcaption class="hero-badge">Daon Stay 02 · ...</figcaption></figure>`
-   - Photos 섹션: `<div class="photo-placeholder" ...> ... </div>` → `<div class="gallery"><figure><img src="..." width="960" height="720" loading="lazy" alt="설명"><figcaption>설명</figcaption></figure>...</div>`
-3. `og:image` / `twitter:image` / JSON-LD `"image"` 의 01 사진도 02 대표 사진으로 바꿔 주세요.
-4. `alt`에는 사진에 실제로 보이는 것(가구·색·공간)을 적어 주세요. AI 검색에서 이미지 설명으로 읽힙니다.
+| 파일 | 내용 | 크기 |
+|---|---|---|
+| `daon-stay-02-studio-overview.jpg` | 스튜디오 전체(식탁·주방·2층 퀸벤드) — 히어로·대표·og:image | 1200×800 |
+| `daon-stay-02-queen-bunk-beds-ladder.jpg` | 퀸벤드 2개(상층·하층)·사다리 | 1200×900 |
+| `daon-stay-02-lower-queen-bed.jpg` | 아래층 퀸베드·간접조명 | 1200×800 |
+| `daon-stay-02-upper-queen-bed.jpg` | 위층 퀸베드 | 1200×800 |
+| `daon-stay-02-queen-bunk-bed-and-kitchen.jpg` | 벤드 옆 주방 카운터 | 1200×800 |
+| `daon-stay-02-kitchen-washer.jpg` | 주방(커피머신·전자레인지·세탁기) | 1200×800 |
+| `daon-stay-02-dining-table.jpg` | 식탁·옷걸이·욕실 입구 | 1200×900 |
+| `daon-stay-02-bathroom.jpg` | 전용 욕실(초록 타일·원형 거울) | 1200×800 |
+| `daon-stay-02-shower.jpg` | 샤워실 | 1200×900 |
+| `daon-stay-02-towel-rack.jpg` | 옷걸이·수건 선반 | 1200×900 |
+| `daon-stay-02-courtyard.jpg` | 01·02 공용 마당(야간) | 1200×900 |
+
+`stay-02/index.html` 히어로·갤러리·`og:image`/`twitter:image`/JSON-LD `image`(11장)에 반영했고, `index.html`의 두 유닛 카드 상단에 카드 사진(`.unit-photo`)을 넣었습니다. `llms.txt`에도 사진 안내를 추가했습니다. 새 사진을 바꿀 때는 같은 파일명으로 덮어쓰면 됩니다(4:3 비율 권장, 1200px 폭).
 
 ### 기존 01 사진 고해상도 원본이 있으면
 같은 파일명으로 덮어쓰기만 하면 됩니다. HTML의 `width`/`height` 값은 실제 비율(4:3)만 맞으면 크게 상관없습니다.
@@ -211,7 +220,7 @@ ChatGPT 라이브러리의 2026-11-27 초안(`daon-stay-preview.html`)에 base64
 | # | 항목 | 현재 사이트 처리 | 확인 후 할 일 |
 |---|---|---|---|
 | 1 | **실제 도메인** | GitHub Pages `https://sophiasway09-ctrl.github.io/daonstay-seoul/` 사용 중 | 커스텀 도메인이 정해지면 2번 섹션대로 교체 + `CNAME` 추가 |
-| 2 | **다온스테이 02 사진** | 플레이스홀더("Photos coming soon") | 3번 섹션대로 사진 추가 |
+| 2 | **다온스테이 02 사진** | 완료 (2026-12-26) — Airbnb 공개 리스팅 사진 11장 반영, 히어로·갤러리·og:image·JSON-LD·홈 카드 사진 교체 | 사진을 새로 찍으면 3번 섹션의 파일명대로 덮어쓰기 |
 | 3 | **다온스테이 02 Airbnb 링크** | `https://www.airbnb.com/h/daondaon` (공유된 짧은 주소) | `airbnb.com/rooms/<숫자>` 주소를 알면 영문권 방문자에게 더 안정적이므로 교체 권장 |
 | 4 | **02 전용 편의시설** | 공통 검증 항목만 기재 (Wi-Fi, 스마트TV, 냉난방, 세탁기·건조기, 주방·조리도구, 무료 수하물 보관, 셀프 체크인) | 02만의 추가 항목(예: 네스프레소, 드라이어 등) 확인되면 `stay-02` 본문·JSON-LD·FAQ에 추가 |
 | 5 | **입구 계단·무장애 접근성** | "지상 1층(1F)이라 엘리베이터 불필요"까지만 기재. 휠체어·유모차 완전 무계단 여부는 호스트 확인 안내 | 입구에 계단이 있으면 FAQ·가이드 문구 수정 |

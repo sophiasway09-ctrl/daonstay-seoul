@@ -331,7 +331,10 @@ section.tight { padding: clamp(1.2rem, 2.5vw, 2rem) 0; }
   margin-bottom: .8rem;
 }
 
-.unit-card { display: flex; flex-direction: column; }
+.unit-card { display: flex; flex-direction: column; overflow: hidden; }
+.unit-card.has-photo { padding-top: 0; }
+.unit-photo { margin: 0 calc(-1 * clamp(1.25rem, 2.5vw, 1.9rem)) clamp(1rem, 2vw, 1.3rem); }
+.unit-photo img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .unit-card .tag {
   display: inline-block;
   align-self: flex-start;
