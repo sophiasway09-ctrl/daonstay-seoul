@@ -2,6 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MS5E9XDX7G"></script>
+<script>
+/* Free GA4 (Google Analytics 4) — Daon Stay Seoul. No PII; page path and outbound Airbnb link only. */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-MS5E9XDX7G');
+(function () {
+  var STAY_01 = ['1710859787044383558', 'daonstayyy'];
+  var STAY_02 = ['daondaon', 'casage' + 'mma'];
+  function unitOf(href) {
+    var i;
+    for (i = 0; i < STAY_01.length; i++) { if (href.indexOf(STAY_01[i]) !== -1) return 'stay_01'; }
+    for (i = 0; i < STAY_02.length; i++) { if (href.indexOf(STAY_02[i]) !== -1) return 'stay_02'; }
+    return '';
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    while (el && el.nodeType === 1 && el.tagName !== 'A') { el = el.parentElement; }
+    if (!el || el.nodeType !== 1 || el.tagName !== 'A' || typeof el.href !== 'string') return;
+    var href = el.href;
+    var unit = unitOf(href);
+    if (!unit) return;
+    var params = { link_url: href, page_path: location.pathname };
+    gtag('event', unit === 'stay_01' ? 'airbnb_click_stay01' : 'airbnb_click_stay02', params);
+    gtag('event', 'click_booking', { unit: unit, link_url: href, page_path: location.pathname });
+  });
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daon Stay 02 | Hongdae &amp; Hapjeong Stay for 4 Guests (2 Queen Beds)</title>
 <meta name="description" content="Daon Stay 02 is a ground-floor studio-style stay for up to 4 guests near Hongdae and Hapjeong, Mapo-gu, Seoul: 1 bedroom, 2 queen beds, 1 private bathroom, kitchen, washer and dryer, free luggage storage and a gated courtyard shared only with Daon Stay 01 guests.">
