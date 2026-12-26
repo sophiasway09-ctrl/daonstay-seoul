@@ -8,7 +8,7 @@ Last updated: 2026-12-26
 ## Stays
 
 - [Daon Stay 01](https://sophiasway09-ctrl.github.io/daonstay-seoul/stay-01/): Entire ground-floor home (1F) for up to 8 guests. 3 bedrooms, 4 queen beds (Bedroom 1: 1 queen; Bedroom 2: 2 queens in a raised loft reached by wooden stairs; Bedroom 3: 1 queen), 3 en-suite bathrooms (one private bathroom per bedroom). Full kitchen (refrigerator, microwave, induction cooktop, Nespresso machine, cookware, tableware), dining table with orange banquette bench, portable smart TV, free Wi-Fi, air conditioning and heating, washer and dryer, hairdryer, full-length mirror, phone charger. Also known as "Daon Stay Hongdae". Airbnb: https://www.airbnb.com/rooms/1710859787044383558
-- [Daon Stay 02](https://sophiasway09-ctrl.github.io/daonstay-seoul/stay-02/): Studio-style ground-floor unit (1F) for up to 4 guests. 1 bedroom area, 2 queen beds, 1 private bathroom. Kitchen with cookware, smart TV, free Wi-Fi, air conditioning and heating, washer and dryer. Formerly listed as "Casa Gemma". Airbnb: https://www.airbnb.com/h/daondaon
+- [Daon Stay 02](https://sophiasway09-ctrl.github.io/daonstay-seoul/stay-02/): Studio-style ground-floor unit (1F) for up to 4 guests. 1 bedroom area, 2 queen beds (a queen-size bunk bed with upper and lower queen mattresses and a wooden ladder), 1 private bathroom. Kitchen with cookware, smart TV, free Wi-Fi, air conditioning and heating, washer and dryer. Formerly listed as "Casa Gemma". Airbnb: https://www.airbnb.com/h/daondaon
 
 ## Photos
 
@@ -39,7 +39,7 @@ Last updated: 2026-12-26
 
 ## Frequently asked questions
 
-- [Daon Stay Seoul FAQ](https://sophiasway09-ctrl.github.io/daonstay-seoul/faq/): booking, check-in and check-out, free luggage storage, en-suite bathrooms, the shared courtyard, ground-floor access for seniors and strollers, families and groups, airport train, Bus 6002 and private van pickup.
+- [Daon Stay Seoul FAQ](https://sophiasway09-ctrl.github.io/daonstay-seoul/faq/): booking, check-in and check-out, free luggage storage, en-suite bathrooms, the shared courtyard, ground-floor access for seniors and strollers, families and groups (including a family of 8, multigenerational stays and booking both units), airport train, Bus 6002 and private van pickup.
 
 ## Guides
 
