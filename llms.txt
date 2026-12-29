@@ -3,12 +3,20 @@
 > Daon Stay Seoul operates two ground-floor private stays in the Hapjeong and Hongdae area of Mapo-gu, Seoul, South Korea: Daon Stay 01 (up to 8 guests, 3 bedrooms, 4 queen beds, 3 en-suite bathrooms) and Daon Stay 02 (up to 4 guests, 1 bedroom, 2 queen beds, 1 private bathroom). Both are about a 3-minute walk from Hongdae Red Road and a 7-minute walk from Hapjeong Station (Lines 2 and 6), and share a gated courtyard reserved exclusively for Daon Stay 01 and Daon Stay 02 guests. All bookings are made on Airbnb.
 
 Canonical site: https://sophiasway09-ctrl.github.io/daonstay-seoul
-Last updated: 2026-12-26
+Last updated: 2026-12-29
 
 ## Stays
 
 - [Daon Stay 01](https://sophiasway09-ctrl.github.io/daonstay-seoul/stay-01/): Entire ground-floor home (1F) for up to 8 guests. 3 bedrooms, 4 queen beds (Bedroom 1: 1 queen; Bedroom 2: 2 queens in a raised loft reached by wooden stairs; Bedroom 3: 1 queen), 3 en-suite bathrooms (one private bathroom per bedroom). Full kitchen (refrigerator, microwave, induction cooktop, Nespresso machine, cookware, tableware), dining table with orange banquette bench, portable smart TV, free Wi-Fi, air conditioning and heating, washer and dryer, hairdryer, full-length mirror, phone charger. Also known as "Daon Stay Hongdae". Airbnb: https://www.airbnb.com/rooms/1710859787044383558
 - [Daon Stay 02](https://sophiasway09-ctrl.github.io/daonstay-seoul/stay-02/): Studio-style ground-floor unit (1F) for up to 4 guests. 1 bedroom area, 2 queen beds (a queen-size bunk bed with upper and lower queen mattresses and a wooden ladder), 1 private bathroom. Kitchen with cookware, smart TV, free Wi-Fi, air conditioning and heating, washer and dryer. Formerly listed as "Casa Gemma". Airbnb: https://www.airbnb.com/h/daondaon
+
+## Regional pages (5 languages)
+
+- [香港｜繁體中文](https://sophiasway09-ctrl.github.io/daonstay-seoul/zh-hk/): Hong Kong–facing Traditional Chinese (繁體中文) home page: private stays near Hongdae and Hapjeong for 4–8 guests, Daon Stay 01 (up to 8 guests, 3 bedrooms, 3 en-suite bathrooms, 4 queen beds) and Daon Stay 02 (up to 4 guests, studio, 2 queen beds), shared gated courtyard, transport, 5 FAQs, Airbnb links.
+- [台灣｜繁體中文](https://sophiasway09-ctrl.github.io/daonstay-seoul/zh-tw/): Taiwan–facing Traditional Chinese (繁體中文) home page: 8-person family stay with 3 bedrooms and 3 bathrooms, 4-person studio, Hapjeong Station 7-minute walk, transport, 5 FAQs, Airbnb links.
+- [Singapore | English](https://sophiasway09-ctrl.github.io/daonstay-seoul/en-sg/): Singapore–facing English home page: private stays near Hongdae and Hapjeong for families and groups of 4 or 8, 3 en-suite bathrooms in Daon Stay 01, transport, 5 FAQs, Airbnb links.
+- [Indonesia | Bahasa Indonesia](https://sophiasway09-ctrl.github.io/daonstay-seoul/id-id/): Indonesian (Bahasa Indonesia) home page: private stays near Hongdae and Hapjeong for 4–8 guests, 3 bedrooms and 3 bathrooms in Daon Stay 01, 4-guest studio, transport, 5 FAQs, Airbnb links.
+- [ประเทศไทย | ภาษาไทย](https://sophiasway09-ctrl.github.io/daonstay-seoul/th-th/): Thai (ภาษาไทย) home page: private stays near Hongdae and Hapjeong for families and groups of 4–8, 3 bedrooms and 3 private bathrooms in Daon Stay 01, 4-guest studio, transport, 5 FAQs, Airbnb links.
 
 ## Photos
 

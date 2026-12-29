@@ -29,6 +29,11 @@ This repository is the official website of Daon Stay Seoul: plain, static HTML a
 | `/stay-02/` | Daon Stay 02 — details, photo gallery, FAQ |
 | `/faq/` | Frequently asked questions |
 | `/guides/` | Seoul stay guides — family travel, group accommodation, Hongdae vs Hapjeong, Incheon Airport transfers |
+| `/zh-hk/` | 香港｜繁體中文 — Hong Kong regional home page (Chinese, Traditional) |
+| `/zh-tw/` | 台灣｜繁體中文 — Taiwan regional home page (Chinese, Traditional) |
+| `/en-sg/` | Singapore | English — Singapore regional home page |
+| `/id-id/` | Indonesia | Bahasa Indonesia — Indonesia regional home page |
+| `/th-th/` | ประเทศไทย | ภาษาไทย — Thailand regional home page |
 
 Also included at the site root: `sitemap.xml`, `robots.txt`, and `llms.txt` (a plain-text summary for AI assistants).
 

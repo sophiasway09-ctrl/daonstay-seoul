@@ -621,3 +621,14 @@ details.faq .answer p:last-child { margin-bottom: 0; }
   .site-header, .cta-band, .site-footer { display: none; }
   body { background: #fff; }
 }
+
+/* ---------- Language switcher (multilingual 5-locale pages, 2026-12-29) ---------- */
+.locale-nav-wrap { padding-bottom: .6rem; }
+.locale-nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .82rem; line-height: 1.5; }
+.locale-nav a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid transparent; padding: .1rem 0; }
+.locale-nav a:hover { color: var(--terra-dark); border-color: var(--terra); }
+.locale-nav a[aria-current="page"] { color: var(--terra-dark); font-weight: 700; border-color: var(--terra); }
+@media (max-width: 640px) {
+  .locale-nav-wrap { padding-top: .1rem; padding-bottom: .5rem; }
+  .locale-nav { gap: .25rem .8rem; font-size: .78rem; }
+}
